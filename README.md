@@ -1,59 +1,116 @@
-Bang & Olufsen — Landing Page
+# Bang & Olufsen Landing Page
 
-A responsive landing page for Bang & Olufsen, a Danish luxury audio brand known for its timeless design and exceptional sound quality.
-[DEMO DEPLOY LINK](https://dmitriys2k.github.io/Bang-Olufsen-Landing-Page/)
+A modern, responsive landing page for **Bang & Olufsen**, a Danish luxury audio brand renowned for its iconic design, premium craftsmanship, and exceptional sound quality.
 
-✨ Features
+## Live Demo
 
-Fully responsive — mobile-first design with breakpoints for tablet and desktop
-Smooth navigation — anchor-based menu with CSS-only open/close animation
-Product showcase — recommended products section with hover effects
-Categories grid — visual category browsing with scale transitions
-About section — full-width background image with brand story
-Contact form — functional form with validation, resets on submit
-Google Fonts — Manrope typeface for a clean, modern look
+🔗 **Demo:** https://dmitriys2k.github.io/Bang-Olufsen-Landing-Page/
 
-🛠 Tech Stack
+---
 
-HTML5 — semantic markup
-SCSS — variables, mixins
-Parcel — zero-config bundler with SCSS compilation
-GitHub Actions — automatic deploy to GitHub Pages on push
+## Features
 
-🚀 Getting Started
+* **Responsive Design** — optimized for mobile, tablet, and desktop devices
+* **Smooth Navigation** — anchor-based navigation with a CSS-powered mobile menu
+* **Product Showcase** — featured products section with interactive hover effects
+* **Category Gallery** — visually engaging category grid with smooth scale transitions
+* **About Section** — immersive brand story with a full-width background image
+* **Contact Form** — user-friendly form with validation and automatic reset after submission
+* **Modern Typography** — clean and elegant design powered by the Manrope font family
 
-bash# Install dependencies
+---
+
+## Tech Stack
+
+### Frontend
+
+* HTML5
+* SCSS (Sass)
+
+### Build Tools
+
+* Parcel
+
+### Deployment & CI/CD
+
+* GitHub Pages
+* GitHub Actions
+
+---
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/dmitriys2k/Bang-Olufsen-Landing-Page.git
+cd Bang-Olufsen-Landing-Page
+```
+
+### Install dependencies
+
+```bash
 npm install
+```
 
-# Start development server
+### Run locally
 
+```bash
 npm start
+```
 
-# Build for production
+### Build for production
 
+```bash
 npm run build
+```
 
-# Deploy to GitHub Pages
+### Deploy to GitHub Pages
 
+```bash
 npm run deploy
+```
 
-📁 Project Structure
+---
 
+## Project Structure
+
+```text
 src/
 ├── img/
-│ ├── icons/ # SVG icons (phone, burger menu, close)
-│ ├── products/ # Product and category images
-│ ├── header-bg.png # Hero background
-│ └── media-player-bg.png
+│   ├── icons/
+│   ├── products/
+│   ├── header-bg.png
+│   └── media-player-bg.png
+│
 ├── scripts/
-│ └── main.js
+│   └── main.js
+│
 ├── styles/
-│ ├── blocks/ # Per-component SCSS files
-│ ├── variables.scss # Colors, breakpoints
-│ ├── mixins.scss # Responsive helpers
-│ └── main.scss # Entry point
+│   ├── blocks/
+│   ├── variables.scss
+│   ├── mixins.scss
+│   └── main.scss
+│
 └── index.html
+```
 
-📐 Design
+---
 
-[FIGMA MOCKUP](https://www.figma.com/design/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?node-id=6817-212&t=kVjCOIPBm1YiIUbe-0/)
+## Design Reference
+
+🎨 Figma Design:
+https://www.figma.com/design/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?node-id=6817-212&t=kVjCOIPBm1YiIUbe-0
+
+---
+
+## Key Learning Outcomes
+
+This project demonstrates:
+
+* Responsive web design principles
+* Semantic HTML structure
+* SCSS architecture with reusable mixins and variables
+* CSS animations and transitions
+* Mobile-first development approach
+* Automated deployment workflow using GitHub Actions
