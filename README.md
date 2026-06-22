@@ -1,7 +1,7 @@
 Bang & Olufsen — Landing Page
 
 A responsive landing page for Bang & Olufsen, a Danish luxury audio brand known for its timeless design and exceptional sound quality.
-[DEMO DEPLOY LINK]()
+[DEMO DEPLOY LINK](https://dmitriys2k.github.io/Bang-Olufsen-Landing-Page/)
 
 ✨ Features
 
@@ -16,7 +16,7 @@ Google Fonts — Manrope typeface for a clean, modern look
 🛠 Tech Stack
 
 HTML5 — semantic markup
-SCSS — variables, mixins, BEM methodology
+SCSS — variables, mixins
 Parcel — zero-config bundler with SCSS compilation
 GitHub Actions — automatic deploy to GitHub Pages on push
 
